@@ -1,4 +1,4 @@
-# Anitha-DataAnalyst-Internship-Portfolio
+# Mosya Jeevana Tejaswi-DataAnalyst-Internship-Portfolio
 # 📊 Data Analytics Internship Portfolio
 
 ## ApexPlanet Software Pvt. Ltd. – 60 Days Data Analytics Internship
@@ -9,7 +9,7 @@ Welcome to my Data Analytics Internship Portfolio. This repository showcases the
 
 ## 👩‍💻 About Me
 
-I am Anitha, a Computer Science student passionate about Data Analytics, Artificial Intelligence, and Machine Learning. During this internship, I worked on real-world business datasets to derive actionable insights and build interactive dashboards using industry-standard tools.
+I am Mosya Jeevana Tejaswi, a Computer Science student passionate about Data Analytics, Artificial Intelligence.. During this internship, I worked on real-world business datasets to derive actionable insights and build interactive dashboards using industry-standard tools.
 
 ---
 
@@ -41,7 +41,7 @@ Prepared raw data for analysis by handling missing values, duplicates, inconsist
 - Data Dictionary
 - Pandas
 
-🔗 Repository:https://github.com/anithapappala20-ui/Task1-Data-Immersion-and-Wrangling
+🔗 Repository:https://github.com/Jeevanamosya/TASK--1-DATA_WRANGLING
 
 
 ---
@@ -57,7 +57,7 @@ Performed descriptive statistics, SQL analysis, and visualizations to identify i
 - Business Intelligence
 - Data Visualization
 
-🔗 Repository:https://github.com/anithapappala20-ui/Task-2-Exploratory-Data-Analysis-EDA-Business-Intelligence
+🔗 Repository: https://github.com/Jeevanamosya/TASK--2-Exploratory-Data-Analysis-EDA-Business-Intelligence
 
 
 ---
@@ -79,7 +79,7 @@ Developed an interactive dashboard with KPIs and deep-dive business analysis.
 Looker Studio--- https://datastudio.google.com/u/0/reporting/f01c255a-5ae8-4ba9-9b3c-d009d5a19db2/page/Jq31F
 
 🔗 Repository:
-https://github.com/anithapappala20-ui/Task-3-deep-dive-analysis-and-interactive-dashboarding
+https://github.com/Jeevanamosya/Deep-Drive-Analysis-Interactive-Dashboard
 
 ---
 
@@ -97,7 +97,7 @@ Presented business insights through storytelling and validated findings using hy
 - Decision Making
 
 🔗 Repository:
-https://github.com/anithapappala20-ui/Task4-Data-Story-Telling-And-Statistical-Validation
+https://github.com/Jeevanamosya/Data-Story-Telling-And-Statistical-Validation
 
 ---
 
